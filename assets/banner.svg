@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Rizwan Ahmed Shivalli, Mobile Application Team Lead">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d3b5c"/>
+      <stop offset="1" stop-color="#0d1f33"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5aa9ff"/>
+      <stop offset="1" stop-color="#7ee0c3"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="280" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <circle cx="1060" cy="40" r="210" fill="#ffffff" opacity="0.035"/>
+    <circle cx="1150" cy="270" r="150" fill="#ffffff" opacity="0.04"/>
+    <g fill="none" stroke="#ffffff" stroke-width="3" opacity="0.22">
+      <rect x="905" y="62" width="96" height="176" rx="16" transform="rotate(-8 953 150)"/>
+      <rect x="1018" y="52" width="104" height="190" rx="18" transform="rotate(7 1070 147)"/>
+    </g>
+    <g opacity="0.5" transform="rotate(7 1070 147)">
+      <rect x="1036" y="84" width="68" height="8" rx="4" fill="url(#glow)"/>
+      <rect x="1036" y="104" width="44" height="8" rx="4" fill="#ffffff" opacity="0.5"/>
+      <rect x="1036" y="124" width="56" height="8" rx="4" fill="#ffffff" opacity="0.35"/>
+      <rect x="1036" y="190" width="68" height="26" rx="8" fill="url(#glow)" opacity="0.8"/>
+    </g>
+    <rect x="64" y="60" width="72" height="6" rx="3" fill="url(#glow)"/>
+    <text x="64" y="134" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="-1">Rizwan Ahmed Shivalli</text>
+    <text x="64" y="182" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#cfdcec">Mobile Application Team Lead</text>
+    <text x="64" y="224" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#8fa8c4">React Native · iOS and Android · Kuwait City, Kuwait</text>
+  </g>
+</svg>
