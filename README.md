@@ -10,11 +10,9 @@ Mobile team lead with 8+ years of experience building React Native apps for iOS,
 
 ## Skills
 
-| | |
-| --- | --- |
-| **Technical** | React Native, React.js, iOS, Android, Redux, Redux-Saga, Redux Thunk, Firebase, Crashlytics, CI/CD |
-| **Payments** | K-NET, credit cards, Apple Pay, Google Pay, Samsung Pay, Tally |
-| **Languages** | English (full professional), Hindi (professional working), Kannada (limited working) |
+- **Technical:** React Native, React.js, iOS, Android, Redux, Redux-Saga, Redux Thunk, Firebase, Crashlytics, CI/CD
+- **Payments:** K-NET, credit cards, Apple Pay, Google Pay, Samsung Pay, Tally
+- **Languages:** English (full professional), Hindi (professional working), Kannada (limited working)
 
 ## Experience
 
